@@ -1,0 +1,12 @@
+
+# Core libraries
+pandas==2.3.3
+numpy=2.3.3
+
+# Visualization
+matplotlib=3.10.7
+seaborn=0.13.2
+
+# Optional (used in your code for warnings and datetime operations)
+warnings
+calendar
